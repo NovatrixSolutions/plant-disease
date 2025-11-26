@@ -1,21 +1,19 @@
 fastapi
 uvicorn[standard]
-python-multipart
-
-tensorflow-cpu==2.20.0
-numpy==1.26.4
-pillow
-
 jinja2
 
-gTTS
-googletrans==4.0.0-rc1
-
+# ML + numeric stack versions compatible with Render + TF
+numpy==1.23.5
+pillow
 matplotlib
-
-
 aiofiles
-h5py
+h5py==3.8.0
 opencv-python-headless
 
+# extra deps you use
 gdown
+googletrans==4.0.0-rc1
+gTTS
+
+# TensorFlow optimized for CPU (works on Render)
+tensorflow-cpu==2.12.0
