@@ -1,0 +1,109 @@
+{
+  "Healthy": {
+    "en": {
+      "summary": "Plant appears healthy.",
+      "steps": ["No action needed.", "Monitor regularly."],
+      "pesticides": ["None — no pesticide required (monitor only)."]
+    },
+    "te": {
+      "summary": "మొక్క ఆరోగ్యంగా ఉంది.",
+      "steps": ["ఏ చర్య అవసరం లేదు.", "తరచుగా పరిశీలించండి."],
+      "pesticides": ["ఆవశ్యకత లేదు — ఫంగిసైడ్/పెస్టిసైడ్ అవసరం లేదు (పర్యవేక్షించండి)."]
+    },
+    "hi": {
+      "summary": "पौधा स्वस्थ दिख रहा है।",
+      "steps": ["कोई कार्रवाई आवश्यक नहीं।", "नियमित रूप से जाँच करें।"],
+      "pesticides": ["आवश्यक नहीं — कोई कीटनाशक/फफूंदनाशक आवश्यक नहीं (केवल निगरानी करें)।"]
+    }
+  },
+
+  "Powdery": {
+    "en": {
+      "summary": "Powdery mildew (white powdery spots).",
+      "steps": [
+        "Remove and destroy infected leaves.",
+        "Apply sulfur or potassium bicarbonate spray.",
+        "Improve air circulation and avoid overhead irrigation."
+      ],
+      "pesticides": [
+        "Sulfur-based fungicide (follow label directions).",
+        "Potassium bicarbonate spray (effective for powdery mildew).",
+        "Neem oil (organic option; follow application rates).",
+        "Propiconazole or other systemic fungicide (use as recommended)."
+      ]
+    },
+    "te": {
+      "summary": "పౌడరీ మిల్డ్యూ (తెల్లటి పొడి మచ్చలు).",
+      "steps": [
+        "సంక్రమిత ఆకులను తొలగించి నాశనం చేయండి.",
+        "సల్ఫర్ లేదా పొటాషియం బైకార్బోనేట్ స్ప్రే వాడండి.",
+        "గాలి ప్రసరణను మెరుగుపరచండి మరియు పై నుండి నీరు పోయవద్దు."
+      ],
+      "pesticides": [
+        "సల్ఫర్ ఆధారిత ఫంగిసైడ్ (లేబుల్ సూచనలు పాటించండి).",
+        "పొటాషియం బైకార్బోనేట్ స్ప్రే (పౌడరీ మిల్డ్యూకి ఉపయోగం).",
+        "నీమ్ ఆయిల్ (ఆర్గానిక్ ఎంపిక; సూచించిన పరిమాణంలో ఉపయోగించండి).",
+        "ప్రోపికోనాజోల్ లేదా ఇతర సిస్టెమిక్ ఫంగిసైడ్ (సిఫారసుల ప్రకారం ఉపయోగించండి)."
+      ]
+    },
+    "hi": {
+      "summary": "पाउडरी मिल्ड्यू (सफ़ेद पाउडर जैसे धब्बे).",
+      "steps": [
+        "संक्रमित पत्तों को हटाकर नष्ट करें।",
+        "सल्फर या पोटैशियम बाइकार्बोनेट स्प्रे का उपयोग करें।",
+        "हवा का संचार बढ़ाएँ और ऊपर से पानी देने से बचें।"
+      ],
+      "pesticides": [
+        "सल्फर-आधारित कवकनाशी (लेबल निर्देशों का पालन करें)।",
+        "पोटैशियम बाइकार्बोनेट स्प्रे (पाउडरी मिल्ड्यू के लिए प्रभावी)।",
+        "नीम तेल (ऑर्गेनिक विकल्प; मात्रा का पालन करें)।",
+        "प्रोपिकोनाज़ोल या अन्य प्रणालीगत कवकनाशी (अनुशंसित अनुसार उपयोग)।"
+      ]
+    }
+  },
+
+  "Rust": {
+    "en": {
+      "summary": "Rust disease (orange/brown pustules).",
+      "steps": [
+        "Remove heavily infected leaves.",
+        "Apply recommended fungicide.",
+        "Practice crop rotation and use resistant varieties."
+      ],
+      "pesticides": [
+        "Copper-based fungicide (e.g., copper oxychloride) — follow label.",
+        "Mancozeb (protectant fungicide) — use as directed.",
+        "Azoxystrobin (systemic fungicide) — for severe infections.",
+        "Propiconazole (foliar/systemic option) — follow safety instructions."
+      ]
+    },
+    "te": {
+      "summary": "రస్ట్ వ్యాధి (నారింజ/గోధుమ పుటికలు).",
+      "steps": [
+        "బాగా సంక్రమిత ఆకులను తొలగించండి.",
+        "సిఫారసు చేసిన ఫంగిసైడ్ ఉపయోగించండి.",
+        "పంట మార్పిడి చేయండి మరియు నిరోధక రకాలను ఉపయోగించండి."
+      ],
+      "pesticides": [
+        "తాంబెరు ఆధారిత ఫంగిసైడ్ (ఉదాహరణ: కాపర్ ఆక్సీక్లోరైడ్) — లేబుల్ పాటించండి.",
+        "మాంకోజేబ్ (ప్రోటెక్టెంట్ ఫంగిసైడ్) — సూచనల ప్రకారం వాడండి.",
+        "అజోక్సిస్ట్రోబిన్ (సిస్టెమిక్ ఫంగిసైడ్) — తీవ్రమైన సంక్రమణకు.",
+        "ప్రోపికోనాజోల్ (ఫోలియర్/సిస్టెమిక్ ఎంపిక) — భద్రతా సూచనలు పాటించండి."
+      ]
+    },
+    "hi": {
+      "summary": "रस्ट रोग (नारंगी/भूरे फफोले)।",
+      "steps": [
+        "अत्यधिक संक्रमित पत्तों को हटाएँ।",
+        "अनुशंसित फफूंदनाशी का उपयोग करें।",
+        "फसल चक्र अपनाएँ और प्रतिरोधक किस्मों का उपयोग करें।"
+      ],
+      "pesticides": [
+        "तांबे-आधारित कवकनाशी (जैसे: कापर ऑक्सीक्लोराइड) — लेबल का पालन करें।",
+        "मैनकोज़ेब (प्रोटेक्टेंट कवकनाशी) — निर्देशानुसार उपयोग करें।",
+        "अज़ॉक्सिस्ट्रोबिन (सिस्टमिक कवकनाशी) — गम्भीर संक्रमण के लिए।",
+        "प्रोपिकोनाज़ोल (पत्तियों/सिस्टमिक विकल्प) — सुरक्षा निर्देशों का पालन करें।"
+      ]
+    }
+  }
+}
